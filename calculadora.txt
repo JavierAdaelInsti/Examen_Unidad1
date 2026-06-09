@@ -1,1 +1,2 @@
 "//Version base de la calculadora" 
+"[Operaci¢n] Funci¢n Suma Implementada." 
